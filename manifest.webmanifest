@@ -7,8 +7,8 @@
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#7db8ee",
- "theme_color": "#0d3354",
+ "background_color": "#03312f",
+ "theme_color": "#03312f",
  "categories": [
   "productivity",
   "utilities"
@@ -32,29 +32,6 @@
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
-  }
- ],
- "screenshots": [
-  {
-   "src": "icons/shot-1.png",
-   "sizes": "780x1688",
-   "type": "image/png",
-   "form_factor": "narrow",
-   "label": "Start with your design"
-  },
-  {
-   "src": "icons/shot-2.png",
-   "sizes": "780x1688",
-   "type": "image/png",
-   "form_factor": "narrow",
-   "label": "Check every card"
-  },
-  {
-   "src": "icons/shot-wide.png",
-   "sizes": "1400x900",
-   "type": "image/png",
-   "form_factor": "wide",
-   "label": "Design your card"
   }
  ]
 }

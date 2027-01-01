@@ -66,7 +66,7 @@ Parastoo: OFL-1.1
 Estedad: OFL-1.1
 Oi: OFL-1.1
 Fustat: OFL-1.1
-Cooper Bold: OFL-1.1 (Caprasimo; the computer's own Cooper Black is used where installed)
+Cooper Bold: OFL-1.1 (Cooper*, indestructible type)
 Anton: OFL-1.1
 Cinzel: OFL-1.1
 Poppins: OFL-1.1
@@ -121,3 +121,5 @@ Ubuntu: UFL-1.0
 Malayalam fonts marked GPL or from SMC: Swathanthra Malayalam Computing, https://smc.org.in
 
 face-api.js (with TensorFlow.js) and the tiny face detector model: MIT, TensorFlow.js Apache-2.0
+
+KATF emblem, flag and IT Wing mark: Kerala Arabic Teachers Federation. Not covered by the licences above.

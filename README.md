@@ -13,9 +13,9 @@ This folder is a complete web app. It needs no server and no build step.
 
 ## Installing
 
-- **Android (Chrome):** open the link, press **Install**, confirm.
+- **Android (Chrome):** open the link, press **INSTALL** beside the counters, then **Install** in Chrome's window.
 - **iPhone, iPad (Safari):** open the link, **Share** → **Add to Home Screen** → **Add**.
-- **Computer (Chrome, Edge):** open the link, press **Install app**.
+- **Computer (Chrome, Edge):** open the link, press **INSTALL**.
 
 ## Updating
 
@@ -33,6 +33,6 @@ Do not upload project files, photos or Apps Script code here: a public repositor
 | `index.html` | The app |
 | `fonts-ui.css` | Fonts of the interface |
 | `fonts-ml.css`, `fonts-ar.css`, `fonts-en.css` | Malayalam, Arabic and English card fonts |
-| `manifest.webmanifest`, `icons/` | App name, icon and install pictures |
+| `manifest.webmanifest`, `icons/` | App name and icon |
 | `sw.js` | Makes the app work without internet |
 | `LICENSES.txt` | Licences of the fonts and libraries used |
