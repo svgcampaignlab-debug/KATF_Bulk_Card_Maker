@@ -19,7 +19,7 @@ This folder is a complete web app. It needs no server and no build step.
 
 ## Updating
 
-Upload the new files over the old ones with the same names. Installed apps pick up the change after they are opened twice.
+Upload the new files over the old ones with the same names. Installed apps pick up the change by themselves the next time they are opened with internet.
 
 ## Privacy
 
